@@ -1,0 +1,18 @@
+# Photo Processing Requirements
+# Install with: pip install -r requirements-photo.txt
+
+# Core image processing libraries
+Pillow>=10.0.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# Advanced background removal (recommended)
+rembg>=2.0.50
+onnxruntime>=1.22.0  # Required for rembg AI models
+
+# Optional: Additional image processing tools
+scikit-image>=0.21.0
+imageio>=2.31.0
+
+# Face detection for head size adjustment
+mediapipe>=0.10.0  # Better face detection than OpenCV
